@@ -35,6 +35,8 @@ def finish(p, d, rows, signature):
         from noise100 import apply
 
         apply(rows)
+        from register import apply_register
+        apply_register(d, rows)
         from expression import mix_levels
 
         levels = mix_levels(rows)

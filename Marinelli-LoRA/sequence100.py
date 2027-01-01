@@ -33,6 +33,8 @@ def candidates(group):
     for f in [active, *sorted(active.parent.glob("*-?.wav"))]:
         if choices and f == active:
             continue
+        if f != active and not f.with_suffix(".asr.json").is_file():
+            continue
         cfg = json.loads(f.with_suffix(".json").read_text())
         assert cfg["signature"] == signature and cfg["text"] == target
         hyp = json.loads(f.with_suffix(".asr.json").read_text())
