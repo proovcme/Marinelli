@@ -34,7 +34,7 @@ def save(name, items):
 
 
 def cover():
-    s = new(356, "Marinelli — Cross-language dubbing on Apple Silicon")
+    s = new(356, "Marinelli — Digital replicas of people")
     for x in range(600, 1160, 52):
         s.append(line(x, 44, x, 312, muted, 1, 0.1))
     for y in range(48, 310, 43):
@@ -58,13 +58,13 @@ def cover():
             )
     s += [
         line(57, 62, 99, 62, orange, 4),
-        text(115, 69, "SPEECH RESEARCH", 18, mint, "monospace", 'letter-spacing="3"'),
+        text(115, 69, "DIGITAL HUMAN RESEARCH", 18, mint, "monospace", 'letter-spacing="3"'),
         text(49, 202, "Marinelli", 113, paper, "Georgia, serif", 'letter-spacing="-5"'),
-        text(58, 256, "Cross-language dubbing", 31),
+        text(58, 256, "Digital replicas of people", 31),
         text(
             59,
             305,
-            "ITALIAN  /  RUSSIAN     ·     MLX  +  LoRA",
+            "VOICE   /   PROSODY   /   PERFORMANCE",
             16,
             muted,
             "monospace",

@@ -2,7 +2,13 @@
 
 # Marinelli
 
-An independent research project on Italian-to-Russian dubbing with MLX. How much of a performance survives when the words change? A voice can remain consistent across takes while losing the sudden drop in pitch that made the original line work.
+**Marinelli is a research system for creating digital replicas of people.** The first module focuses on voice identity and delivery. Can you recognize the speaker describing an ordinary breakfast, without seeing their face or hearing a familiar line? Does that identity persist when the speaker switches languages or addresses a crowd?
+
+The current code covers voice profiles, acoustic adaptation, prosody, take selection and mixing. Facial expression, gesture and behavior remain research directions.
+
+### Speech outside the scene
+
+Run `python3 neutral.py` to aggregate [27 neutral speech trials](../data/neutral.csv). We paired two Russian texts with three text–seed combinations, using a fixed voice sample per condition and no scene prompt. For the eight-episode adapter, changing the reference raised mean speaker similarity from 0.452 to 0.496. Training with an additional latent speaker loss yielded 0.489 with the second reference. These are exploratory cosine scores. Listening tests remain essential. The [method notes](identity.md) explain why these scores cannot be compared directly with the dubbing experiment below.
 
 [Russian overview](../README.md) · [Measurements](../data/paired.csv) · [Experiment code](../Marinelli-LoRA/)
 

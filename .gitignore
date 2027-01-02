@@ -37,3 +37,8 @@
 !/.github/workflows/
 /.github/workflows/*
 !/.github/workflows/check.yml
+
+!/neutral.py
+!/tests/test_neutral.py
+!/docs/identity.md
+!/data/neutral.csv
