@@ -42,3 +42,5 @@
 !/tests/test_neutral.py
 !/docs/identity.md
 !/data/neutral.csv
+
+!/Marinelli-LoRA/PROSODY.md
